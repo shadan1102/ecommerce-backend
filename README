@@ -1,0 +1,13 @@
+Tech Stack:
+- Node.js
+- Express.js
+- MySQL
+- JWT Authentication
+
+Features:
+- User Registration
+- User Login
+- Product Listing
+- Cart Management
+- Order Placement
+- Order History
